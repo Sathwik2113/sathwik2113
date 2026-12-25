@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Subramanya Sathwik 👋
 
-<!--
-**Sathwik2113/sathwik2113** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student at SRM Institute of Science and Technology.
 
-Here are some ideas to get you started:
+💻 Interested in Software Development, Data Structures & Algorithms, and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+
+- Languages: Java, C, SQL
+- Web Technologies: HTML, CSS, JavaScript
+- Database: MySQL, DBMS
+- Problem Solving: Data Structures & Algorithms
+
+Projects
+
+- AI Nexus: AI Training Dataset Management System
+- Event Management System: Web-based event creation and registration application
+
+Coding Profiles
+
+- "LeetCode" (https://leetcode.com/u/Sathwik_2113/)
+- "LinkedIn" (https://www.linkedin.com/in/subramanya-sathwik-t-a033b8384/)
+
+Currently
+
+- Strengthening my DSA and programming skills.
+- Building practical software development projects.
+- Exploring AI and emerging technologies.
+
+📫 Open to Software Development Internship opportunities.
